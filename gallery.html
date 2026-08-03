@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Gallery | Taste Haven</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="loader"><span></span></div>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="index.html"
+          ><i class="fa-solid fa-utensils"></i> Taste Haven</a
+        ><button class="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+        <div class="nav-links">
+          <a href="index.html">Home</a><a href="menu.html">Menu</a
+          ><a href="about.html">About</a
+          ><a href="reservations.html">Reservations</a
+          ><a class="active" href="gallery.html">Gallery</a
+          ><a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow" style="color: #f5d66f"
+            >A little atmosphere</span
+          >
+          <h1>Our Gallery</h1>
+          <p>Plates, places and the people who make Taste Haven feel alive.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="toolbar">
+            <div class="filters">
+              <button class="filter-btn active" data-filter="all">
+                All moments</button
+              ><button class="filter-btn" data-filter="food">Food</button
+              ><button class="filter-btn" data-filter="interior">
+                Interior</button
+              ><button class="filter-btn" data-filter="outdoor">Outdoor</button
+              ><button class="filter-btn" data-filter="kitchen">Kitchen</button>
+            </div>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item menu-card" data-category="food">
+              <img
+                src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+                alt="Colourful plated meal"
+              /><span>From the kitchen</span>
+            </figure>
+            <figure class="gallery-item menu-card" data-category="interior">
+              <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+                alt="Warm restaurant interior"
+              /><span>The dining room</span>
+            </figure>
+            <figure class="gallery-item menu-card" data-category="outdoor">
+              <img
+                src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80"
+                alt="Outdoor restaurant seating"
+              /><span>Garden evenings</span>
+            </figure>
+            <figure class="gallery-item menu-card" data-category="kitchen">
+              <img
+                src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
+                alt="Chef working"
+              /><span>Behind the pass</span>
+            </figure>
+            <figure class="gallery-item menu-card" data-category="food">
+              <img
+                src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80"
+                alt="Fresh pasta"
+              /><span>Handmade pasta</span>
+            </figure>
+            <figure class="gallery-item menu-card" data-category="food">
+              <img
+                src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=900&q=80"
+                alt="Cocktail"
+              /><span>Golden hour drinks</span>
+            </figure>
+            <figure class="gallery-item menu-card" data-category="interior">
+              <img
+                src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=900&q=80"
+                alt="Restaurant tables"
+              /><span>Set for you</span>
+            </figure>
+            <figure class="gallery-item menu-card" data-category="kitchen">
+              <img
+                src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=80"
+                alt="Chef in kitchen"
+              /><span>Craft in motion</span>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="lightbox">
+      <button aria-label="Close image">×</button><img src="" alt="" />
+    </div>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" style="color: #fff" href="index.html"
+              ><i class="fa-solid fa-utensils"></i> Taste Haven</a
+            >
+            <p>Thoughtful food, good conversation, and moments that linger.</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="menu.html">Our Menu</a></li>
+              <li><a href="about.html">Our Story</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Visit Us</h4>
+            <ul>
+              <li>12 Haven Lane, VI, Lagos</li>
+              <li>+234 801 234 5678</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Hours</h4>
+            <ul>
+              <li>Mon–Thu: 11am–10pm</li>
+              <li>Fri–Sun: 10am–11pm</li>
+            </ul>
+          </div>
+        </div>
+        <div class="copyright">© 2026 Taste Haven Restaurant.</div>
+      </div>
+    </footer>
+    <button class="scroll-top"><i class="fa-solid fa-arrow-up"></i></button>
+    <script src="js/script.js"></script>
+  </body>
+</html>
